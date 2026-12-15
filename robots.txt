@@ -1,0 +1,27 @@
+# 스테이양촌 (Stay Yangchon) — robots.txt
+# 모든 검색엔진과 AI 크롤러의 수집을 허용합니다.
+
+User-agent: *
+Allow: /
+
+# AI 크롤러를 별도로 막지 않습니다.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# 공개 주소: https://hhihhj-eng.github.io/stayyangchon/
+Sitemap: https://hhihhj-eng.github.io/stayyangchon/sitemap.xml
